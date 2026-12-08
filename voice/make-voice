@@ -1,0 +1,4 @@
+#!/bin/sh
+# 새 대본을 내 목소리 WAV로 만드는 명령
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec "$DIR/.venv/bin/python" "$DIR/make_voice.py" "$@"

@@ -1,0 +1,21 @@
+{
+  "name": "science-shorts-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "주제 한 줄로 한국어 과학 쇼츠를 만드는 macOS 프로그램과 AI 에이전트 스킬",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "playwright-core install chromium",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.1",
+    "pretendard": "1.3.9",
+    "three": "0.187.0"
+  },
+  "license": "MIT",
+  "repository": "github:syncflow001/science-shorts-skill"
+}

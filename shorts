@@ -1,0 +1,3 @@
+#!/bin/sh
+# 어느 폴더에서든 쇼츠 제작 프로그램을 실행하는 명령
+exec node "$(dirname "$0")/src/main.mjs" "$@"
